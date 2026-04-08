@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>C:\Users\USER\OneDrive\Desktop\Denver System\HRManagementSystem\dist\HRManagementSystem.jar</jar>
+  <outfile>C:\Users\USER\OneDrive\Desktop\Denver System\HRManagementSystem\dist\HRManagementSystem.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon></icon>
+  <classPath>
+    <mainClass>com.hrproject.ui.LoginFrame</mainClass>
+    <cp>HRManagementSystem.jar</cp>
+    <cp>lib/jfreechart-1.0.19.jar</cp>
+    <cp>lib/jcommon-1.0.23.jar</cp>
+    <cp>lib/mysql-connector-j-9.6.0.jar</cp>
+    <cp>lib/rs2xml.jar</cp>
+    <cp>lib/h2-2.2.224.jar</cp>
+  </classPath>
+  <jre>
+    <path>%JAVA_HOME%;%PATH%</path>
+    <requiresJdk>false</requiresJdk>
+    <requires64Bit>false</requires64Bit>
+    <minVersion></minVersion>
+    <maxVersion></maxVersion>
+  </jre>
+</launch4jConfig>
